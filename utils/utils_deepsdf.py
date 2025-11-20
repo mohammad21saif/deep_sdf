@@ -22,8 +22,10 @@ def clamp(x, delta=torch.tensor([[0.1]]).to(device)):
 
 def SDFLoss_multishape(sdf, prediction, x_latent, sigma):
     """Loss function introduced in the paper DeepSDF for multiple shapes."""
+    scaling_fac = 0.01 # baad mein add kiya hai
     l1 = torch.mean(torch.abs(prediction - sdf))
-    l2 = sigma**2 * torch.mean(torch.linalg.norm(x_latent, dim=1, ord=2))
+    # l2 = scaling_fac*(1/sigma**2) * torch.mean(torch.linalg.norm(x_latent, dim=1, ord=2))
+    l2 = (sigma**2)*torch.mean(torch.linalg.norm(x_latent, dim=1, ord=2))
     loss = l1 + l2
     #print(f'Loss prediction: {l1:.3f}, Loss regulariser: {l2:.3f}')
     return loss, l1, l2

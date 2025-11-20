@@ -1,7 +1,14 @@
 # Config file for reconstructing objects from latent code
 
-folder_sdf: '17_07_172540'   # Path containing training results, stored in results/runs_sdf, example: '14_05_2023'
-obj_ids: '02942699/5d42d432ec71bfa1d5004b533b242ce6'   # Object ID to reconstruct from ShapeNetCore as category/instance, example: ['02942699/6d036fd1c70e5a5849493d905c02fa86'].
+folder_sdf: '18_11_164726'   # Path containing training results, stored in results/runs_sdf, example: '14_05_2023'
+obj_ids: ['02876657/e9371d3abbb3bb7265bca0cae1ecfff5', 
+          '03797390/ea127b5b9ba0696967699ff4ba91a25', 
+          '02946969/b00b507dfbbb528e', 
+          '02946969/b00bb10b92437f9d', 
+          '02946969/b00b38aec2681c77', 
+          '02946969/b00b44ab8d1f2009', 
+          '02946969/b00b63638cd34b08', 
+          '02946969/b00be574069b22fb']   # Object ID to reconstruct from ShapeNetCore as category/instance, example: ['02942699/6d036fd1c70e5a5849493d905c02fa86'].
 resolution: 256
 
 # Visible bounding box for shape completion
@@ -11,7 +18,7 @@ z_axis_ratio_bbox: 1
 
 # Inference parameters
 epochs: 10000   # Number of epochs for latent code inference"
-lr: 0.00001   # Learning rate for latent code inference
+lr: 0.001   # Learning rate for latent code inference
 lr_scheduler: True   
 lr_multiplier: 0.5   # Learning rate multiplier for the scheduler (if lr_scheduler: True)
 patience: 100   # Patience for latent code inference (if lr_scheduler: True)

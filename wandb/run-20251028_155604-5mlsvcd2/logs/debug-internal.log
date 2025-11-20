@@ -1,0 +1,13 @@
+{"time":"2025-10-28T15:56:05.125777351+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-28T15:56:05.561011775+05:30","level":"INFO","msg":"stream: created new stream","id":"5mlsvcd2"}
+{"time":"2025-10-28T15:56:05.561101113+05:30","level":"INFO","msg":"handler: started","stream_id":"5mlsvcd2"}
+{"time":"2025-10-28T15:56:05.561143614+05:30","level":"INFO","msg":"stream: started","id":"5mlsvcd2"}
+{"time":"2025-10-28T15:56:05.561156473+05:30","level":"INFO","msg":"sender: started","stream_id":"5mlsvcd2"}
+{"time":"2025-10-28T15:56:05.561156702+05:30","level":"INFO","msg":"writer: started","stream_id":"5mlsvcd2"}
+{"time":"2025-10-28T15:56:09.944161781+05:30","level":"ERROR","msg":"file transfer: upload: failed to upload: 400 Bad Request","task":"DefaultUploadTask{FileKind: 0, Path: /home/moonlab/robo_percep/DeepSDF/wandb/run-20251028_155604-5mlsvcd2/files/28_10_155606/weights.pt, Name: 28_10_155606/weights.pt, Url: https://storage.googleapis.com/wandb-production.appspot.com/dt_007/DeepSDF/5mlsvcd2/28_10_155606/weights.pt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20251028%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20251028T102607Z&X-Goog-Expires=86399&X-Goog-Signature=6a24f0bfbc762a47967e19d727e206a85b2f97084eead2cf370c3d3be059caa089fe79ffa37ccd3791edb9810197feb85370bc2206031ef9e089e9c37a35a76169d1582658b9025e9303ed37eea023cebdca9ef34ce1f9a603f721f4d40440b980e1caaec0c1125460768a76d2c5ed1cfc91ad525a0447046eef825bf3a2f5c5ff4b5f4f14f1fba5b476a00af7111a9ae29c898669d3153e506da7482313e6fcb51d3852b9dff78a9c040580b91afac73da539c8e14ed49d9ae16fe66478ac9ac49e1ecfea9d48db295857e1cf79d03da0ebe03295821e231597342aefff8cafef1f25a0c5604dc4df002eea902bcbcd3bb6dd87c87e3e8ab9d85837537e7a1b&X-Goog-SignedHeaders=host&X-User=mohammad21, Size: 6327009}"}
+{"time":"2025-10-28T16:02:27.842042561+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading 28_10_155606/weights.pt","runtime_seconds":2.624473871,"progress":"5.2MB/6.0MB"},{"desc":"updating run metadata","runtime_seconds":0.000439652}],"total_operations":2}}
+{"time":"2025-10-28T16:02:31.708935866+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-28T16:02:32.093141262+05:30","level":"INFO","msg":"stream: closing","id":"5mlsvcd2"}
+{"time":"2025-10-28T16:02:32.093146949+05:30","level":"INFO","msg":"handler: closed","stream_id":"5mlsvcd2"}
+{"time":"2025-10-28T16:02:32.093182346+05:30","level":"INFO","msg":"sender: closed","stream_id":"5mlsvcd2"}
+{"time":"2025-10-28T16:02:32.093186296+05:30","level":"INFO","msg":"stream: closed","id":"5mlsvcd2"}

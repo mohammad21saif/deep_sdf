@@ -1,0 +1,40 @@
+{
+  "os": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2025-11-18T13:42:21.289195Z",
+  "program": "/home/moonlab/robo_percep/DeepSDF/model/new_train.py",
+  "codePath": "model/new_train.py",
+  "codePathLocal": "model/new_train.py",
+  "git": {
+    "remote": "https://github.com/maurock/DeepSDF.git",
+    "commit": "a64554959ac0cf8ba6cb8525b82db01a002812cf"
+  },
+  "email": "mohammad21@iiserb.ac.in",
+  "root": "/home/moonlab/robo_percep/DeepSDF",
+  "host": "raven",
+  "executable": "/home/moonlab/robo_percep/DeepSDF/.venv/bin/python",
+  "cpu_count": 24,
+  "cpu_count_logical": 32,
+  "gpu": "NVIDIA RTX A4500",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "502392610816",
+      "used": "415330959360"
+    }
+  },
+  "memory": {
+    "total": "67180068864"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA RTX A4500",
+      "memoryTotal": "21464350720",
+      "cudaCores": 7168,
+      "architecture": "Ampere",
+      "uuid": "GPU-2a1f34e5-88cb-6917-0528-28f5cc2482e3"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "ekckma4vlfaql82c4jibs9o2bkjpvd4m"
+}

@@ -1,5 +1,11 @@
 # Config file for reconstructing objects from latent code
 
-folder_sdf: '17_07_172540'   # Path containing training results, stored in results/runs_sdf, example: '14_05_2023'
-obj_ids: ['02942699/5d42d432ec71bfa1d5004b533b242ce6']   # List of object IDs to reconstruct from ShapeNetCore as category/instance, example: ['02942699/6d036fd1c70e5a5849493d905c02fa86'].
+folder_sdf: '18_11_193535'   # Path containing training results, stored in results/runs_sdf, example: '14_05_2023'
+obj_ids: ['02876657/e9371d3abbb3bb7265bca0cae1ecfff5',  
+          '02946969/b00b507dfbbb528e', 
+          '02946969/b00bb10b92437f9d', 
+          '02946969/b00b38aec2681c77', 
+          '02946969/b00b44ab8d1f2009', 
+          '02946969/b00b63638cd34b08', 
+          '02946969/b00be574069b22fb'] # List of object IDs to reconstruct from ShapeNetCore as category/instance, example: ['02942699/6d036fd1c70e5a5849493d905c02fa86'].
 resolution: 256

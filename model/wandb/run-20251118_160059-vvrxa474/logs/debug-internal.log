@@ -1,0 +1,11 @@
+{"time":"2025-11-18T16:00:59.622359897+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-11-18T16:01:00.058510878+05:30","level":"INFO","msg":"stream: created new stream","id":"vvrxa474"}
+{"time":"2025-11-18T16:01:00.058543492+05:30","level":"INFO","msg":"handler: started","stream_id":"vvrxa474"}
+{"time":"2025-11-18T16:01:00.058579256+05:30","level":"INFO","msg":"stream: started","id":"vvrxa474"}
+{"time":"2025-11-18T16:01:00.058619017+05:30","level":"INFO","msg":"writer: started","stream_id":"vvrxa474"}
+{"time":"2025-11-18T16:01:00.058649111+05:30","level":"INFO","msg":"sender: started","stream_id":"vvrxa474"}
+{"time":"2025-11-18T16:01:05.116816317+05:30","level":"INFO","msg":"stream: closing","id":"vvrxa474"}
+{"time":"2025-11-18T16:01:09.156423222+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-18T16:01:09.608925912+05:30","level":"INFO","msg":"handler: closed","stream_id":"vvrxa474"}
+{"time":"2025-11-18T16:01:09.608966839+05:30","level":"INFO","msg":"sender: closed","stream_id":"vvrxa474"}
+{"time":"2025-11-18T16:01:09.60897084+05:30","level":"INFO","msg":"stream: closed","id":"vvrxa474"}

@@ -1,0 +1,55 @@
+/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+============================ Epoch 0 ============================
+Training: loss 0.444450
+Validation: loss 0.062937
+============================ Epoch 1 ============================
+Training: loss 0.061207
+Validation: loss 0.061997
+============================ Epoch 2 ============================
+Training: loss 0.059017
+Validation: loss 0.056702
+============================ Epoch 3 ============================
+Training: loss 0.058131
+Validation: loss 0.067768
+============================ Epoch 4 ============================
+Training: loss 0.058966
+Validation: loss 0.050415
+============================ Epoch 5 ============================
+Training: loss 0.059396
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 105, in __call__
+    avg_val_loss = self.validate(val_loader)
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 196, in validate
+    for batch in val_loader:
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 732, in __next__
+    data = self._next_data()
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 788, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 50, in fetch
+    data = self.dataset.__getitems__(possibly_batched_index)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataset.py", line 416, in __getitems__
+    return [self.dataset[self.indices[idx]] for idx in indices]
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataset.py", line 416, in <listcomp>
+    return [self.dataset[self.indices[idx]] for idx in indices]
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 105, in __call__
+    avg_val_loss = self.validate(val_loader)
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 196, in validate
+    for batch in val_loader:
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 732, in __next__
+    data = self._next_data()
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 788, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 50, in fetch
+    data = self.dataset.__getitems__(possibly_batched_index)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataset.py", line 416, in __getitems__
+    return [self.dataset[self.indices[idx]] for idx in indices]
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/utils/data/dataset.py", line 416, in <listcomp>
+    return [self.dataset[self.indices[idx]] for idx in indices]
+KeyboardInterrupt

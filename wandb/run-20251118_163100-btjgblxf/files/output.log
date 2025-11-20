@@ -1,0 +1,124 @@
+/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+============================ Epoch 0 ============================
+Training: loss 0.577670
+Validation: loss 0.063427
+============================ Epoch 1 ============================
+Training: loss 0.060529
+Validation: loss 0.053959
+============================ Epoch 2 ============================
+Training: loss 0.055750
+Validation: loss 0.052119
+============================ Epoch 3 ============================
+Training: loss 0.053802
+Validation: loss 0.051287
+============================ Epoch 4 ============================
+Training: loss 0.053297
+Validation: loss 0.052608
+============================ Epoch 5 ============================
+Training: loss 0.053902
+Validation: loss 0.049789
+============================ Epoch 6 ============================
+Training: loss 0.051903
+Validation: loss 0.049178
+============================ Epoch 7 ============================
+Training: loss 0.051948
+Validation: loss 0.051634
+============================ Epoch 8 ============================
+Training: loss 0.053233
+Validation: loss 0.049789
+============================ Epoch 9 ============================
+Training: loss 0.051953
+Validation: loss 0.048379
+============================ Epoch 10 ============================
+Training: loss 0.051990
+Validation: loss 0.051755
+============================ Epoch 11 ============================
+Training: loss 0.052938
+Validation: loss 0.061020
+============================ Epoch 12 ============================
+Training: loss 0.053929
+Validation: loss 0.056194
+============================ Epoch 13 ============================
+Training: loss 0.052089
+Validation: loss 0.047758
+============================ Epoch 14 ============================
+Training: loss 0.051889
+Validation: loss 0.050971
+============================ Epoch 15 ============================
+Training: loss 0.051913
+Validation: loss 0.060122
+============================ Epoch 16 ============================
+Training: loss 0.052419
+Validation: loss 0.051857
+============================ Epoch 17 ============================
+Training: loss 0.049535
+Validation: loss 0.056497
+============================ Epoch 18 ============================
+Training: loss 0.050774
+Validation: loss 0.053514
+============================ Epoch 19 ============================
+Training: loss 0.052046
+Validation: loss 0.049910
+============================ Epoch 20 ============================
+Training: loss 0.051892
+Validation: loss 0.056580
+============================ Epoch 21 ============================
+Training: loss 0.053072
+Validation: loss 0.047869
+============================ Epoch 22 ============================
+Training: loss 0.051702
+Validation: loss 0.051524
+============================ Epoch 23 ============================
+Training: loss 0.051573
+Validation: loss 0.048750
+============================ Epoch 24 ============================
+Training: loss 0.050667
+Validation: loss 0.052400
+============================ Epoch 25 ============================
+Training: loss 0.051292
+Validation: loss 0.050773
+============================ Epoch 26 ============================
+Training: loss 0.052972
+Validation: loss 0.052950
+============================ Epoch 27 ============================
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 103, in __call__
+    avg_train_loss = self.train(train_loader)
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 181, in train
+    self.optimizer_model.step()
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 517, in wrapper
+    out = func(*args, **kwargs)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 82, in _use_grad
+    ret = func(*args, **kwargs)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 247, in step
+    adam(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 150, in maybe_fallback
+    return func(*args, **kwargs)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 953, in adam
+    func(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 691, in _multi_tensor_adam
+    torch._foreach_lerp_(
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 103, in __call__
+    avg_train_loss = self.train(train_loader)
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 181, in train
+    self.optimizer_model.step()
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 517, in wrapper
+    out = func(*args, **kwargs)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 82, in _use_grad
+    ret = func(*args, **kwargs)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 247, in step
+    adam(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 150, in maybe_fallback
+    return func(*args, **kwargs)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 953, in adam
+    func(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 691, in _multi_tensor_adam
+    torch._foreach_lerp_(
+KeyboardInterrupt

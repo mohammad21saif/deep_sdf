@@ -1,0 +1,74 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            4cnu8rbk6fbf6pi4ocg4jds3y1atpc0s:
+                codePath: model/new_train.py
+                codePathLocal: model/new_train.py
+                email: mohammad21@iiserb.ac.in
+                executable: /home/moonlab/robo_percep/DeepSDF/.venv/bin/python
+                git:
+                    commit: a64554959ac0cf8ba6cb8525b82db01a002812cf
+                    remote: https://github.com/maurock/DeepSDF.git
+                host: raven
+                os: Linux-6.8.0-87-generic-x86_64-with-glibc2.35
+                program: /home/moonlab/robo_percep/DeepSDF/model/new_train.py
+                python: CPython 3.10.12
+                root: /home/moonlab/robo_percep/DeepSDF
+                startedAt: "2025-11-18T13:40:41.953491Z"
+                writerId: 4cnu8rbk6fbf6pi4ocg4jds3y1atpc0s
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 16
+            "4": 3.10.12
+            "5": 0.22.2
+            "12": 0.22.2
+            "13": linux-x86_64
+batch_size:
+    value: 4096
+clamp:
+    value: true
+clamp_value:
+    value: 0.1
+dataset:
+    value: ShapeNetCoreV2
+epochs:
+    value: 300
+inner_dim:
+    value: 128
+latent_size:
+    value: 32
+loss_multiplier:
+    value: 1
+lr_latent:
+    value: 0.001
+lr_model:
+    value: 0.0001
+lr_multiplier:
+    value: 0.96
+lr_scheduler:
+    value: true
+num_layers:
+    value: 8
+patience:
+    value: 20
+pretrain_optim_latent:
+    value: ""
+pretrain_optim_model:
+    value: ""
+pretrain_weights:
+    value: ""
+pretrained:
+    value: false
+seed:
+    value: 42
+sigma_regulariser:
+    value: 0.01
+skip_connections:
+    value: true

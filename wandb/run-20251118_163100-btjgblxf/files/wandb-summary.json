@@ -1,0 +1,1 @@
+{"train_loss":0.052972447127103806,"val_latent_loss":0.044393278658390045,"_step":26,"val_loss":0.05295022949576378,"best_val_loss":0.04775799438357353,"_timestamp":1.763463687255877e+09,"_runtime":25.321705907,"lr_model":1e-05,"_wandb":{"runtime":25},"val_recon_loss":0.008556955493986607,"lr_latent":0.001}

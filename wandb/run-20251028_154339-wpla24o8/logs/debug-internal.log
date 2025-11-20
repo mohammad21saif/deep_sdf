@@ -1,0 +1,13 @@
+{"time":"2025-10-28T15:43:39.522009655+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-28T15:43:39.953639919+05:30","level":"INFO","msg":"stream: created new stream","id":"wpla24o8"}
+{"time":"2025-10-28T15:43:39.953677565+05:30","level":"INFO","msg":"handler: started","stream_id":"wpla24o8"}
+{"time":"2025-10-28T15:43:39.953749414+05:30","level":"INFO","msg":"stream: started","id":"wpla24o8"}
+{"time":"2025-10-28T15:43:39.953795534+05:30","level":"INFO","msg":"sender: started","stream_id":"wpla24o8"}
+{"time":"2025-10-28T15:43:39.95379808+05:30","level":"INFO","msg":"writer: started","stream_id":"wpla24o8"}
+{"time":"2025-10-28T15:45:18.919172719+05:30","level":"ERROR","msg":"file transfer: upload: failed to upload: 400 Bad Request","task":"DefaultUploadTask{FileKind: 0, Path: /home/moonlab/robo_percep/DeepSDF/wandb/run-20251028_154339-wpla24o8/files/28_10_154340/weights.pt, Name: 28_10_154340/weights.pt, Url: https://storage.googleapis.com/wandb-production.appspot.com/dt_007/DeepSDF/wpla24o8/28_10_154340/weights.pt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20251028%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20251028T101516Z&X-Goog-Expires=86399&X-Goog-Signature=7eb2c209b36d2766f21921da8e37a4c4ef6a159cf0fc94504fda4278184618da6b9800cffdc159e38e59bf81d0ec2689090c4864a13de90b3be230b669138b6c0f1e856b034767a7234361fc93d4b27ef7fe750b475ee3a84d004bf655e9a80b382ae26a5fc1539e1f593d02531c86c65b2794dce2a1f6dfee6eacc89bcb814fff63bb9739ef21623320609d3c36a8e1bdc1b39afdc8b386fac0f01aa66372a492ea2a3d6cbce7d0d11ba07d6f14bd203f59840b78f573822d3996d1d241f48754bef6de722ecf392c87f476e50fe5a06b95fec1d8a95807e09889c658aaef2eaffc6a81742c2d8c6059ab0f598af34e7672c9a76b66bb446630d0d55e912892&X-Goog-SignedHeaders=host&X-User=mohammad21, Size: 1594337}"}
+{"time":"2025-10-28T15:46:13.45684094+05:30","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading 28_10_154340/weights.pt","runtime_seconds":1.609349372,"progress":"1.5MB/1.5MB"},{"desc":"updating run metadata","runtime_seconds":0.000491233}],"total_operations":2}}
+{"time":"2025-10-28T15:46:16.918507406+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-28T15:46:17.274564524+05:30","level":"INFO","msg":"stream: closing","id":"wpla24o8"}
+{"time":"2025-10-28T15:46:17.274584655+05:30","level":"INFO","msg":"handler: closed","stream_id":"wpla24o8"}
+{"time":"2025-10-28T15:46:17.274621154+05:30","level":"INFO","msg":"sender: closed","stream_id":"wpla24o8"}
+{"time":"2025-10-28T15:46:17.274624719+05:30","level":"INFO","msg":"stream: closed","id":"wpla24o8"}

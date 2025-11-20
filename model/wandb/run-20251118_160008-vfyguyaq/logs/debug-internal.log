@@ -1,0 +1,11 @@
+{"time":"2025-11-18T16:00:08.899848313+05:30","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-11-18T16:00:09.342441284+05:30","level":"INFO","msg":"stream: created new stream","id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:09.342487574+05:30","level":"INFO","msg":"handler: started","stream_id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:09.342552088+05:30","level":"INFO","msg":"stream: started","id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:09.342593461+05:30","level":"INFO","msg":"writer: started","stream_id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:09.342610442+05:30","level":"INFO","msg":"sender: started","stream_id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:09.862428139+05:30","level":"INFO","msg":"stream: closing","id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:11.404159625+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-18T16:00:11.878414551+05:30","level":"INFO","msg":"handler: closed","stream_id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:11.878458685+05:30","level":"INFO","msg":"sender: closed","stream_id":"vfyguyaq"}
+{"time":"2025-11-18T16:00:11.878463205+05:30","level":"INFO","msg":"stream: closed","id":"vfyguyaq"}

@@ -1,0 +1,56 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+            "3":
+                - 16
+            "4": 3.10.12
+            "5": 0.22.2
+            "12": 0.22.2
+            "13": linux-x86_64
+batch_size:
+    value: 4096
+clamp:
+    value: true
+clamp_value:
+    value: 0.1
+dataset:
+    value: ShapeNetCoreV2
+epochs:
+    value: 300
+inner_dim:
+    value: 128
+latent_size:
+    value: 32
+loss_multiplier:
+    value: 1
+lr_latent:
+    value: 0.001
+lr_model:
+    value: 0.0001
+lr_multiplier:
+    value: 0.96
+lr_scheduler:
+    value: true
+num_layers:
+    value: 8
+patience:
+    value: 20
+pretrain_optim_latent:
+    value: ""
+pretrain_optim_model:
+    value: ""
+pretrain_weights:
+    value: ""
+pretrained:
+    value: false
+seed:
+    value: 42
+sigma_regulariser:
+    value: 0.01
+skip_connections:
+    value: true

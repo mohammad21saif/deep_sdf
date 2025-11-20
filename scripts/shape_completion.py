@@ -20,7 +20,8 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 def read_params(cfg):
     """Read the settings from the settings.yaml file. These are the settings used during training."""
-    training_settings_path = os.path.join(os.path.dirname(runs_sdf.__file__),  cfg['folder_sdf'], 'settings.yaml') 
+    # training_settings_path = os.path.join(os.path.dirname(runs_sdf.__file__),  cfg['folder_sdf'], 'settings.yaml')
+    training_settings_path = f'./{cfg["folder_sdf"]}/settings.yaml' 
     with open(training_settings_path, 'rb') as f:
         training_settings = yaml.load(f, Loader=yaml.FullLoader)
 
@@ -56,7 +57,8 @@ def generate_partial_pointcloud(cfg):
         samples: np.array, shape (N, 3), where N is the number of points in the partial point cloud.
         """
     # Load mesh
-    obj_path = os.path.join(os.path.dirname(ShapeNetCoreV2.__file__), cfg['obj_ids'], 'models', 'model_normalized.obj')
+    # obj_path = os.path.join(os.path.dirname(ShapeNetCoreV2.__file__), cfg['obj_ids'], 'models', 'model_normalized.obj')
+    obj_path = './data/ShapeNetCoreV2/02946969/b00b38aec2681c77/models/model_normalized.obj'
     mesh_original = utils_mesh._as_mesh(trimesh.load(obj_path))
 
     # In Shapenet, the front is the -Z axis with +Y still being the up axis. 
@@ -83,7 +85,8 @@ def main(cfg):
     model_settings = read_params(cfg)
 
     # Set directory and paths
-    model_dir = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'])
+    # model_dir = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'])
+    model_dir = f'./results/runs_sdf/18_11_164726'
 
     inference_dir = os.path.join(model_dir, f"infer_latent_{datetime.now().strftime('%d_%m_%H%M%S')}")
     if not os.path.exists(inference_dir):

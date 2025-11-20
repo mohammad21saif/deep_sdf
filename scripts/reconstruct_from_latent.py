@@ -12,11 +12,13 @@ import yaml
 Store the mesh in the same folder where the latent code is located."""
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
+setting_input = input("Enter the folder name containing training results (e.g., '28_10_153653'): ")
 
 def read_params(cfg):
     """Read the settings from the settings.yaml file. These are the settings used during training."""
-    training_settings_path = os.path.join(os.path.dirname(runs_sdf.__file__),  cfg['folder_sdf'], 'settings.yaml') 
+    # training_settings_path = os.path.join(os.path.dirname(runs_sdf.__file__),  cfg['folder_sdf'], 'settings.yaml') 
+    training_settings_path = f'./{cfg["folder_sdf"]}/settings.yaml'  # baad mein change kiya hai
+    # training_settings_path = f'./{setting_input}/settings.yaml'
     with open(training_settings_path, 'rb') as f:
         training_settings = yaml.load(f, Loader=yaml.FullLoader)
 
@@ -37,7 +39,9 @@ def reconstruct_object(cfg, latent_code, obj_idx, model, coords_batches, grad_si
         return
     
     # save mesh as obj
-    mesh_dir = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'], 'meshes_training')
+    # mesh_dir = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'], 'meshes_training')
+    mesh_dir = f'./results/runs_sdf/{cfg["folder_sdf"]}/meshes_training'  # baad mein change kiya hai
+    # mesh_dir = f'./results/runs_sdf/{setting_input}/meshes_training'
     if not os.path.exists(mesh_dir):
         os.mkdir(mesh_dir)
     obj_path = os.path.join(mesh_dir, f"mesh_{obj_idx}.obj")
@@ -48,7 +52,9 @@ def main(cfg):
     training_settings = read_params(cfg)
 
     # Load the model
-    weights = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'], 'weights.pt')
+    # weights = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'], 'weights.pt')
+    weights = f'./{cfg["folder_sdf"]}/weights.pt'  # baad mein change kiya hai
+    # weights = f'./{setting_input}/weights.pt'
 
     model = sdf_model.SDFModel(
         num_layers=training_settings['num_layers'], 
@@ -65,8 +71,11 @@ def main(cfg):
     coords_batches = torch.split(coords, 100000)
     
     # Load paths
-    str2int_path = os.path.join(os.path.dirname(results.__file__), 'idx_str2int_dict.npy')
-    results_dict_path = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'], 'results.npy')
+    # str2int_path = os.path.join(os.path.dirname(results.__file__), 'idx_str2int_dict.npy')
+    str2int_path = './results/idx_str2int_dict.npy'  # baad mein change kiya hai
+    # results_dict_path = os.path.join(os.path.dirname(runs_sdf.__file__), cfg['folder_sdf'], 'results.npy')
+    results_dict_path = f'./{cfg["folder_sdf"]}/results.npy'  # baad mein change kiya hai
+    # results_dict_path = f'./{setting_input}/results.npy'
     
     # Load dictionaries
     str2int_dict = np.load(str2int_path, allow_pickle=True).item()

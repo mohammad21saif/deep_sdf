@@ -1,0 +1,23 @@
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_setup.py:_flush():81] Configure stats pid to 686131
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_setup.py:_flush():81] Loading settings from /home/moonlab/.config/wandb/settings
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_setup.py:_flush():81] Loading settings from /home/moonlab/robo_percep/DeepSDF/model/wandb/settings
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /home/moonlab/robo_percep/DeepSDF/model/wandb/run-20251118_160059-vvrxa474/logs/debug.log
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /home/moonlab/robo_percep/DeepSDF/model/wandb/run-20251118_160059-vvrxa474/logs/debug-internal.log
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_init.py:init():832] calling init triggers
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'dataset': 'ShapeNetCoreV2', 'seed': 42, 'epochs': 1000, 'lr_model': 3e-05, 'lr_latent': 0.001, 'batch_size': 256, 'sigma_regulariser': 0.01, 'loss_multiplier': 1, 'clamp': True, 'clamp_value': 0.1, 'num_layers': 8, 'inner_dim': 256, 'latent_size': 64, 'skip_connections': True, 'lr_scheduler': True, 'lr_multiplier': 0.9, 'patience': 20, 'pretrained': False, 'pretrain_weights': '', 'pretrain_optim_model': '', 'pretrain_optim_latent': '', '_wandb': {}}
+2025-11-18 16:00:59,416 INFO    MainThread:686131 [wandb_init.py:init():880] starting backend
+2025-11-18 16:00:59,619 INFO    MainThread:686131 [wandb_init.py:init():883] sending inform_init request
+2025-11-18 16:00:59,621 INFO    MainThread:686131 [wandb_init.py:init():891] backend started and connected
+2025-11-18 16:00:59,622 INFO    MainThread:686131 [wandb_init.py:init():961] updated telemetry
+2025-11-18 16:00:59,624 INFO    MainThread:686131 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-11-18 16:01:01,227 INFO    MainThread:686131 [wandb_init.py:init():1036] starting run threads in backend
+2025-11-18 16:01:01,282 INFO    MainThread:686131 [wandb_run.py:_console_start():2509] atexit reg
+2025-11-18 16:01:01,282 INFO    MainThread:686131 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-11-18 16:01:01,282 INFO    MainThread:686131 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-11-18 16:01:01,282 INFO    MainThread:686131 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-11-18 16:01:01,284 INFO    MainThread:686131 [wandb_init.py:init():1076] run started, returning control to user process
+2025-11-18 16:01:05,116 INFO    wandb-AsyncioManager-main:686131 [service_client.py:_forward_responses():80] Reached EOF.
+2025-11-18 16:01:05,116 INFO    wandb-AsyncioManager-main:686131 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

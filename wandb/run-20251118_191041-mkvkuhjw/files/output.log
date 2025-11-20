@@ -1,0 +1,86 @@
+/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 60, in __call__
+    self.optimizer_model = optim.Adam(self.model.parameters(), lr=self.train_cfg['lr_model'], weight_decay=0)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 101, in __init__
+    super().__init__(params, defaults)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 401, in __init__
+    self.add_param_group(cast(dict, param_group))
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_compile.py", line 46, in inner
+    import torch._dynamo
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+    from . import (
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/aot_compile.py", line 15, in <module>
+    from . import convert_frame
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 57, in <module>
+    from torch._dynamo.symbolic_convert import TensorifyState
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/symbolic_convert.py", line 53, in <module>
+    from torch._dynamo.exc import ObservedException, TensorifyScalarRestartAnalysis
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/exc.py", line 45, in <module>
+    from .utils import counters
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/utils.py", line 67, in <module>
+    import torch.fx.experimental.symbolic_shapes
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/fx/experimental/symbolic_shapes.py", line 3, in <module>
+    import sympy
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/__init__.py", line 31, in <module>
+    from sympy.core.cache import lazy_function
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/core/__init__.py", line 4, in <module>
+    from .sympify import sympify, SympifyError
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/core/sympify.py", line 11, in <module>
+    from sympy.core.random import choice
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/core/random.py", line 25, in <module>
+    from sympy.utilities.iterables import is_sequence
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/utilities/__init__.py", line 11, in <module>
+    from .lambdify import lambdify
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1012, in get_code
+  File "<frozen importlib._bootstrap_external>", line 672, in _compile_bytecode
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 60, in __call__
+    self.optimizer_model = optim.Adam(self.model.parameters(), lr=self.train_cfg['lr_model'], weight_decay=0)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/adam.py", line 101, in __init__
+    super().__init__(params, defaults)
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/optim/optimizer.py", line 401, in __init__
+    self.add_param_group(cast(dict, param_group))
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_compile.py", line 46, in inner
+    import torch._dynamo
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+    from . import (
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/aot_compile.py", line 15, in <module>
+    from . import convert_frame
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 57, in <module>
+    from torch._dynamo.symbolic_convert import TensorifyState
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/symbolic_convert.py", line 53, in <module>
+    from torch._dynamo.exc import ObservedException, TensorifyScalarRestartAnalysis
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/exc.py", line 45, in <module>
+    from .utils import counters
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_dynamo/utils.py", line 67, in <module>
+    import torch.fx.experimental.symbolic_shapes
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/fx/experimental/symbolic_shapes.py", line 3, in <module>
+    import sympy
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/__init__.py", line 31, in <module>
+    from sympy.core.cache import lazy_function
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/core/__init__.py", line 4, in <module>
+    from .sympify import sympify, SympifyError
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/core/sympify.py", line 11, in <module>
+    from sympy.core.random import choice
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/core/random.py", line 25, in <module>
+    from sympy.utilities.iterables import is_sequence
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/sympy/utilities/__init__.py", line 11, in <module>
+    from .lambdify import lambdify
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1012, in get_code
+  File "<frozen importlib._bootstrap_external>", line 672, in _compile_bytecode
+KeyboardInterrupt

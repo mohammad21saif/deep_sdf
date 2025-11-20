@@ -1,0 +1,17 @@
+{
+  "os": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2025-11-18T13:40:41.953491Z",
+  "program": "/home/moonlab/robo_percep/DeepSDF/model/new_train.py",
+  "codePath": "model/new_train.py",
+  "codePathLocal": "model/new_train.py",
+  "git": {
+    "remote": "https://github.com/maurock/DeepSDF.git",
+    "commit": "a64554959ac0cf8ba6cb8525b82db01a002812cf"
+  },
+  "email": "mohammad21@iiserb.ac.in",
+  "root": "/home/moonlab/robo_percep/DeepSDF",
+  "host": "raven",
+  "executable": "/home/moonlab/robo_percep/DeepSDF/.venv/bin/python",
+  "writerId": "4cnu8rbk6fbf6pi4ocg4jds3y1atpc0s"
+}

@@ -1,0 +1,46 @@
+/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+============================ Epoch 0 ============================
+Training: loss 0.182359
+Validation: loss 0.200199
+============================ Epoch 1 ============================
+Training: loss 0.169887
+Validation: loss 0.137048
+============================ Epoch 2 ============================
+Training: loss 0.171195
+Validation: loss 0.141266
+============================ Epoch 3 ============================
+Training: loss 0.171822
+Validation: loss 0.202152
+============================ Epoch 4 ============================
+Training: loss 0.170467
+Validation: loss 0.167221
+============================ Epoch 5 ============================
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 103, in __call__
+    avg_train_loss = self.train(train_loader)
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 179, in train
+    loss_value.backward()
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_tensor.py", line 625, in backward
+    torch.autograd.backward(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/autograd/__init__.py", line 354, in backward
+    _engine_run_backward(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/autograd/graph.py", line 841, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 232, in <module>
+    trainer()
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 103, in __call__
+    avg_train_loss = self.train(train_loader)
+  File "/home/moonlab/robo_percep/DeepSDF/model/new_train.py", line 179, in train
+    loss_value.backward()
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/_tensor.py", line 625, in backward
+    torch.autograd.backward(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/autograd/__init__.py", line 354, in backward
+    _engine_run_backward(
+  File "/home/moonlab/robo_percep/DeepSDF/.venv/lib/python3.10/site-packages/torch/autograd/graph.py", line 841, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
